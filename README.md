@@ -7,7 +7,7 @@ J'aime construire des applications complètes, du serveur à l'interface.
 - 💼 Portfolio : [saifomedj.github.io](https://saifomedj.github.io)
 - 🔗 LinkedIn : [Sif Eddine Medjebeur](https://www.linkedin.com/in/sif-eddine-medjebeur-9688b43a9/)
 - 📫 E-mail : medjebeursifeddine@gmail.com
-- 📍 Avignon, France
+- 📍 Basé à Avignon · mobile partout en France
 
 ## 🚀 Projets
 
